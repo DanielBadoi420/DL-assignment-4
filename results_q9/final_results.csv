@@ -1,0 +1,2 @@
+best_learning_rate,training_loss,validation_accuracy,test_accuracy
+0.01,0.012212131172418594,0.7820000052452087,0.8050000071525574
