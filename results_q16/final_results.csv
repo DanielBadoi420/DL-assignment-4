@@ -1,0 +1,2 @@
+epochs,training_loss,validation_accuracy,test_accuracy,best_epoch,best_validation_accuracy
+5000,0.42592230439186096,0.8018018018018018,0.7053571428571429,1097,0.8378378378378378
