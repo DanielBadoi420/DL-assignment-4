@@ -7,7 +7,6 @@ from q12_dataset_splits import split_dataset
 
 
 def get_a_norm(data):
-    """Apply the Q3 and Q5 normalization to a single protein graph."""
     return normalize_graph(data)
 
 
